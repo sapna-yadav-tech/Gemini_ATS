@@ -1,0 +1,20 @@
+{
+  "name": "Gemini ATS",
+  "description": "A modern Applicant Tracking System (ATS) built with React and powered by the Gemini API for intelligent resume summaries. It features a sleek, drag-and-drop interface to manage candidates through various hiring stages.",
+  "differentiators": [
+    {
+      "title": "Multi-Role Agentic Interface",
+      "text": "This isn't just a tool; it's a team of specialized AI agents working together in the background. Each persona interacts with a system tailored to their specific needs, powered by Gemini."
+    },
+    {
+      "title": "From Data Graveyard to Goldmine",
+      "text": "We are the only ATS that makes your existing talent pool your primary source of hire through proactive AI recommendations and powerful semantic search."
+    },
+    {
+      "title": "Frictionless Collaboration & Automation",
+      "text": "We eliminate the 'follow-up' email. From automated candidate routing to auto-hiring upon offer acceptance, real-time updates ensure the hiring process never stalls and manual work is minimized."
+    }
+  ],
+  "requestFramePermissions": [],
+  "prompt": ""
+}
